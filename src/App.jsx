@@ -35,7 +35,7 @@ const LINKEDIN =
   "https://www.linkedin.com/in/prema-kumaran-a35775114/";
 
 const RESUME =
-  "https://drive.google.com/file/d/1uW2yg7F2BOCOG5kx_dHlF3rWSG4nu1Ms/view?usp=sharing";
+  "https://drive.google.com/file/d/1EfTMS7tiqppNHAKd-bPj1Io0-VBEg0EV/view?usp=sharing";
 
 const CERTIFICATE =
   "https://drive.google.com/file/d/1Gwvr8dtq6Nev6LQe3Ufm9Mu9dsyDNSOH/view?usp=sharing";
